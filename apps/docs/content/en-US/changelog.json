@@ -1,4 +1,4 @@
 {
   "title": "Changelog",
-  "body": "8fd4840 fix: improve secondary contrast and media accessible names\nc24121d docs: generate preview changelog\n744c528 fix: review responsive geometry, original media and reduced motion\nfabff2c feat: create sourced grooming preview for Il salone dei pelosetti"
+  "body": "39ad705 fix: define all palette roles and match visible media labels\n329b3df docs: update accessibility change history\n8fd4840 fix: improve secondary contrast and media accessible names\nc24121d docs: generate preview changelog\n744c528 fix: review responsive geometry, original media and reduced motion\nfabff2c feat: create sourced grooming preview for Il salone dei pelosetti"
 }
