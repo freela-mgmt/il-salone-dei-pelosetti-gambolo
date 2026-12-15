@@ -15,7 +15,13 @@
       "dei pelosetti"
     ],
     "whatsapp": "https://wa.me/393519256352",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Il+salone+dei+pelosetti+Via+Fosso+7+Gambolo"
+    "maps": "https://www.google.com/maps/search/?api=1&query=Il+salone+dei+pelosetti+Via+Fosso+7+Gambolo",
+    "postal": {
+      "streetAddress": "Via Fosso 7",
+      "addressLocality": "Gambolò",
+      "postalCode": "27025",
+      "addressCountry": "IT"
+    }
   },
   "nav": [
     {
@@ -42,7 +48,8 @@
   "hero": {
     "intro": "La passione per gli animali, ogni giorno in salone. A Gambolò, Il salone dei pelosetti presenta toelettatura, cura del mantello e prodotti per il pelo.",
     "action": "Chiedi un appuntamento",
-    "caption": "Scena illustrativa di toelettatura."
+    "caption": "Scena illustrativa di toelettatura.",
+    "closing": "Il prossimo incontro, in salone."
   },
   "services": [
     {
@@ -172,6 +179,7 @@
     "phone": "Chiama",
     "email": "E-mail",
     "instagram": "Instagram",
-    "facebook": "Facebook"
+    "facebook": "Facebook",
+    "preview": "Anteprima illustrativa"
   }
 }
