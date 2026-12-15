@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Il salone dei pelosetti | Toelettatura a Gambolò",
+    "description": "Toelettatura per animali a Gambolò, Via Fosso 7. Scopri i contenuti originali del salone, i prodotti presentati e i contatti per un appuntamento."
+  },
+  "brand": {
+    "name": "Il salone dei pelosetti",
+    "phone": "+393519256352",
+    "email": "ilsalonedeipelosetti@yahoo.com",
+    "address": "Via Fosso 7, 27025 Gambolò (PV)",
+    "instagram": "https://www.instagram.com/il_salone_dei_pelosetti/",
+    "facebook": "https://www.facebook.com/people/Il-salone-dei-pelosetti/100059689115670/",
+    "wordmark": [
+      "Il salone",
+      "dei pelosetti"
+    ],
+    "whatsapp": "https://wa.me/393519256352",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Il+salone+dei+pelosetti+Via+Fosso+7+Gambolo"
+  },
+  "nav": [
+    {
+      "label": "Servizi",
+      "href": "#servizi"
+    },
+    {
+      "label": "La cura",
+      "href": "#cura"
+    },
+    {
+      "label": "Dal salone",
+      "href": "#video"
+    },
+    {
+      "label": "Prodotti",
+      "href": "#prodotti"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "intro": "La passione per gli animali, ogni giorno in salone. A Gambolò, Il salone dei pelosetti presenta toelettatura, cura del mantello e prodotti per il pelo.",
+    "action": "Chiedi un appuntamento",
+    "caption": "Scena illustrativa di toelettatura."
+  },
+  "services": [
+    {
+      "title": "Toelettatura",
+      "text": "Il servizio del salone, per la cura del tuo animale. Chiedi modalità e disponibilità."
+    },
+    {
+      "title": "Il mantello",
+      "text": "Descrivi il pelo del tuo animale e concorda il servizio con il salone."
+    },
+    {
+      "title": "Prodotti Yuup!",
+      "text": "Prodotti per il pelo presentati sul profilo: scopri gli annunci originali."
+    },
+    {
+      "title": "Appuntamenti",
+      "text": "Contatta il salone per conoscere prezzi, orari e disponibilità aggiornati."
+    }
+  ],
+  "care": {
+    "title": "Il suo pelo,\nla sua cura.",
+    "intro": "Ogni appuntamento comincia da una conversazione: racconta al salone il tuo animale e ciò che cerchi.",
+    "cards": [
+      {
+        "title": "Parliamo del servizio",
+        "text": "Contatta il salone per concordare la toelettatura. Questa anteprima non sostituisce la valutazione diretta.",
+        "photo": "19145879"
+      },
+      {
+        "title": "Il prossimo incontro",
+        "text": "Per disponibilità, tempi e prezzi, chiama o scrivi su WhatsApp al numero pubblicato dal salone.",
+        "photo": "5042849"
+      },
+      {
+        "title": "Anche in vetrina",
+        "text": "I post mostrano prodotti Yuup! per il pelo. Chiedi quali sono attualmente disponibili.",
+        "photo": "29821060"
+      }
+    ],
+    "strip": "Piccoli compagni,\nuna grande passione."
+  },
+  "video": {
+    "title": "Momenti\ndal salone.",
+    "intro": "Animali, prodotti e quotidianità dal profilo ufficiale. Ogni contenuto conserva la sua data: aprilo nel player Instagram per vederlo nella sua forma originale.",
+    "note": "Le fotografie di questa pagina sono illustrative. Nei contenuti originali del profilo possono comparire montaggi o immagini elaborate: non sono fotografie documentarie degli ambienti.",
+    "items": [
+      {
+        "code": "DZNtgzFoEwY",
+        "title": "ICE · giugno 2026",
+        "context": "Un momento quotidiano con ICE, pubblicato dal salone.",
+        "photo": "29821060"
+      },
+      {
+        "code": "DZLNopNtz2t",
+        "title": "Yuup! · giugno 2026",
+        "context": "Presentazione di un prodotto; chiedi impiego e disponibilità al salone.",
+        "photo": "6931998"
+      },
+      {
+        "code": "DY7vlxotW6l",
+        "title": "La vetrina · maggio 2026",
+        "context": "Un video delle novità presentate in negozio.",
+        "photo": "1044054"
+      },
+      {
+        "code": "DQOQ8dgjamE",
+        "title": "Artù · ottobre 2025",
+        "context": "Il post originale con Artù e la parola «biscottino».",
+        "photo": "3990438"
+      },
+      {
+        "code": "DN46CNsjGSU",
+        "title": "Dal salone · agosto 2025",
+        "context": "Un momento del profilo, conservato con la sua data.",
+        "photo": "19145879"
+      }
+    ]
+  },
+  "products": {
+    "title": "Le novità Yuup!",
+    "items": [
+      {
+        "name": "Shampoo e Balsamo 2 in 1",
+        "text": "Il post del 10 dicembre 2026 presenta il prodotto due in uno e ne annuncia la disponibilità in toelettatura.",
+        "url": "https://www.instagram.com/p/DgxCxNkht7a/"
+      },
+      {
+        "name": "Spray con Tea Tree Oil e Olio di Neem",
+        "text": "Un prodotto presentato nel video del 4 giugno 2026. Chiedi al salone indicazioni d’uso e disponibilità attuale.",
+        "url": "https://www.instagram.com/reel/DZLNopNtz2t/"
+      }
+    ],
+    "note": "Annunci datati dal profilo. Prezzi e disponibilità attuale da confermare direttamente.",
+    "action": "Apri il post originale"
+  },
+  "community": {
+    "title": "A Gambolò,\nin Via Fosso.",
+    "left": "Il salone si trova in Via Fosso 7. Puoi telefonare, scrivere su WhatsApp oppure inviare un’e-mail per informazioni.",
+    "right": "Orari e prezzi aggiornati non sono confermati in questa anteprima. Concorda direttamente il tuo prossimo appuntamento.",
+    "action": "Apri le indicazioni"
+  },
+  "closing": {
+    "title": "Ci vediamo in salone.",
+    "text": "Scrivi per il tuo prossimo appuntamento.",
+    "action": "Contatta il salone"
+  },
+  "footer": {
+    "title": "Il salone dei pelosetti",
+    "note": "Anteprima indipendente e proposta di sito. Fotografie e filmato illustrativi da Pexels; illustrazione originale generata con IA. Non identificano necessariamente il salone o i suoi clienti. I video originali si aprono tramite Instagram.",
+    "docs": "Documentazione",
+    "credit": "Il salone dei pelosetti · proposta di sito"
+  },
+  "ui": {
+    "menu": "Menu",
+    "close": "Chiudi",
+    "book": "Appuntamenti",
+    "pause": "Pausa animazioni",
+    "resume": "Riprendi animazioni",
+    "play": "Apri video",
+    "next": "Video successivo",
+    "previous": "Video precedente",
+    "official": "Dal profilo ufficiale",
+    "visit": "Apri su Instagram",
+    "illustration": "Fotografia illustrativa, non un cliente del salone.",
+    "art": "Illustrazione originale generata con IA.",
+    "skip": "Vai al contenuto",
+    "phone": "Chiama",
+    "email": "E-mail",
+    "instagram": "Instagram",
+    "facebook": "Facebook"
+  }
+}

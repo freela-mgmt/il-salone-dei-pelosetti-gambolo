@@ -1,0 +1,22 @@
+{
+  "title": "Il salone dei pelosetti \u2014 preview documentation",
+  "description": "Independent Italian T0 grooming/contact proposal.",
+  "sections": [
+    {
+      "title": "Scope and architecture",
+      "text": "Static Next.js web/docs export, no backend/data collection. JSON CMS/Zod/CmsPort/ContentFactory/ConfigManager. infra.cms.provider=json and CONFIG_PROVIDER=json. Theme/design-system separate."
+    },
+    {
+      "title": "Reference and content",
+      "text": "Kindred measured layout/960px behavior reused, no original assets. Medical/team/subscription modules replaced with grooming/contact/five actual pet/product/shop native clips and dated Yuup items. Current prices/hours unknown."
+    },
+    {
+      "title": "Media and motion",
+      "text": "Licensed generic Pexels film/photographs and original generated raster artwork. Original business files remain research-only,13distinct images/eight decoded complete videos. Five curated native clips, exclude cartoons/duplicate holiday greetings. Festive/AI photo backgrounds not documentary venue evidence. Manualpause/reduced/offscreen handling; original source scroll/line/card motion preserved."
+    },
+    {
+      "title": "Verification",
+      "text": "Build/export, browser visual/functional/media/motion and published Lighthouse required. Tests/lint/coverage/Storybook disabled. Public catalogue/highlights inaccessible without login, no absence claimed. Preview noindex and independent proposal."
+    }
+  ]
+}
